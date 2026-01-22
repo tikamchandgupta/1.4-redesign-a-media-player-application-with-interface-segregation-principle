@@ -1,6 +1,6 @@
 package com.epam.campus;
 
-public class VideoPlayer implements Player{
+interface VideoPlayer extends Player{
     public void play(){
         System.out.println("Video is playing");
     }
