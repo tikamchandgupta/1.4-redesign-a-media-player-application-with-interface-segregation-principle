@@ -8,8 +8,8 @@ public class App {
         System.out.println("Hello World!");
         Radio radio = new Radio();
         Tv tv = new Tv();
-        radio.audioPlayer.play();
-        tv.videoPlayer.play();
-        tv.audioPlayer.play();
+        radio.playAudio();
+        tv.playVideo();
+        tv.playAudio();
     }
 }
